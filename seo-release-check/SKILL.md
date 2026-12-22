@@ -25,6 +25,10 @@ Release diff, affected routes and templates, current and candidate environments,
 - Keep the gate scoped to the changed surface unless asked for a broader audit.
 - Indexing and traffic are delayed outcomes, not immediate deployment checks.
 
+## Safety rule
+
+Do not infer production indexability from staging alone; verify the deployed response and keep later search-report checks separate.
+
 ## Output and connections
 
 Return a URL-level release matrix with expected and observed signals, blockers, and follow-up. Search Console is optional for later monitoring; supplied responses and diffs work in chat. Follow [Google Search Central](https://developers.google.com/search/docs/fundamentals/seo-starter-guide).

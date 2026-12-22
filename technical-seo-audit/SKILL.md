@@ -25,6 +25,10 @@ Production hostname, intended indexable URLs, route and deployment configuration
 - Check whether noindex or crawl blocking is intentional before changing it.
 - Distinguish indexing eligibility, actual indexing, and search traffic.
 
+## Safety rule
+
+Verify the intended visibility of private, duplicate, and staging pages before recommending removal of robots or noindex controls.
+
 ## Output and connections
 
 Return a URL-pattern findings table with evidence, cause, priority, fix, and verification. Search Console access is optional for live indexing reports; otherwise use supplied exports and page responses. Follow [Google Search Central](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) and its [canonical guidance](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls).

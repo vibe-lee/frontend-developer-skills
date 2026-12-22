@@ -25,6 +25,10 @@ Use the component or page, intended interaction, browser or device target, scree
 - Verify focus placement and restoration for overlays and dynamically inserted content where relevant.
 - Report automated results, keyboard checks, and assistive-technology checks separately; absence of automated findings is not conformance.
 
+## Safety rule
+
+Do not claim whole-site or WCAG conformance from one component, one automated scan, or an unrendered snippet.
+
 ## Output and connections
 
 Local code and a browser are sufficient; no external service is required. In plain chat, review supplied markup and interaction details, but do not claim WCAG conformance from a snippet. Use [W3C's ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/) for current pattern guidance.

@@ -25,6 +25,10 @@ Affected routes, page content, current HTML head, framework metadata API, canoni
 - Do not point distinct canonical pages to one URL merely to remove duplication.
 - Keep social preview images and descriptions aligned with the actual page.
 
+## Safety rule
+
+Do not collapse distinct pages onto one canonical URL solely to clear duplicate-title or duplicate-description reports.
+
 ## Output and connections
 
 Return a page-template metadata matrix, code change or mapping, and rendered validation. No external service is required; a browser or social preview tool is optional. In chat, use supplied HTML and page content. Consult [Google's snippet guidance](https://developers.google.com/search/docs/appearance/snippet) and [canonical guidance](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls) for current search behavior.

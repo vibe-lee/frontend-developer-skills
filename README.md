@@ -23,6 +23,14 @@
 | [seo-release-check](seo-release-check/README.md) | Catch search-facing regressions around releases. |
 | [web-metadata-management](web-metadata-management/README.md) | Keep page search and social metadata accurate. |
 
+## Prompt and safety examples
+
+Every skill has an `examples.md` with requests that should and should not activate it. Skills involving live systems, sensitive data, external writes, or irreversible changes also include a concrete safety example and a matching rule in `SKILL.md`. These examples describe expected behavior; live client activation and output quality require separate testing.
+
+## Naming convention
+
+Skill folders use lowercase words separated by hyphens, and the `name` in `SKILL.md` matches the folder. Use `domain-job` when a platform or domain changes how the job is done, such as `terraform-plan-review`; use a short job name when the context is already clear, such as `code-review`. Treat published names as stable installation paths.
+
 ## Optional connections
 
 Browser and performance tools can verify rendered pages. Search Console and analytics access are optional for live search evidence. Without them, use repository files, page responses, traces, and supplied reports.

@@ -25,6 +25,10 @@ Representative pages, content model, existing markup, templates, and target sear
 - Keep markup synchronized with visible page content and avoid conflicting duplicate entities.
 - Mark eligibility unverified if current feature requirements cannot be checked.
 
+## Safety rule
+
+Do not create review, rating, price, or availability markup from invented values or content absent from the visible page.
+
 ## Output and connections
 
 Return markup or a precise mapping, validation evidence, and remaining unknowns. No service is required locally; a reachable deployment helps with live URL tests. Check [Google structured data guidance](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data) and feature-specific documentation.

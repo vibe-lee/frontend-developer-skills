@@ -25,6 +25,10 @@ Affected URL patterns, device and network targets, field reports, lab traces, pa
 - Explain field and lab disagreement rather than averaging them.
 - A fast broken or empty page is not an improvement.
 
+## Safety rule
+
+Reject a speed change that removes required content, accessibility behavior, or user-visible functionality.
+
 ## Output and connections
 
 Return a metric-specific diagnosis, before-and-after evidence, and follow-up. Monitoring access is optional; supplied traces or local tools can suffice. Use current [Web Vitals guidance](https://web.dev/articles/vitals) for metric definitions.
